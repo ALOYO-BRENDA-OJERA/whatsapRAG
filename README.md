@@ -42,21 +42,3 @@ Add your whatsapp chats with different contacts in the Whatsapp_Chats folder in 
 
 Finally, pass your message (along with sender's name) as the parameter to the ```rag_chain.invoke("Type Message Here")``` function.
 
-## Conclusions 💯🔥
-
-This project successfully implemented a Retrieval Augmented Generation (RAG) solution by leveraging Langchain, ChromaDB, and Llama3 as the LLM. To evaluate the system's performance, we utilized the EU AI Act from 2023. The results demonstrated that the RAG model delivers accurate answers to questions posed about the Act.
-
-## Future Work ⚡✨
-
-* Integration with the WhatsApp Business API to let the app directly reply on WhatsApp (waiting for access from WhatsApp).
-* Android and iOS apps to make this service available on your phone.
-* Better mitigation of hallucinations by the LLM by optimizing the document embeddings.
-* Replies based on relation with user.
-* Ability to edit replies prior to sending them.
-
----
-
-#### **If you like this LLM Project do drop ⭐ to this repo**
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sahil-mehra/) &nbsp; [![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sahilpmehra/)
-
----
